@@ -1,3 +1,6 @@
+# Pseudocode-water billing systems
+
+```tex 
 START
 WATER BILLING SYSTEM
 Group E-G12
